@@ -1,0 +1,637 @@
+body
+{
+    margin:0;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.wrapper
+{
+    height: 100vh;
+    overflow-y: auto;
+    overflow-x: hidden;
+    perspective: 10px;
+    scroll-behavior:smooth;
+}
+
+header
+{
+    position:relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    transform-style: preserve-3d;
+    z-index: -5;
+}
+
+.bg1
+{
+   
+    width:100%;
+}
+
+.background
+{
+    transform: translateZ(-10px) scale(2);
+}
+
+.foreground
+{
+    transform: translateZ(-5px) scale(1.5);
+}
+
+.intro{
+
+    transform: translateZ(-8px) scale(2);
+}
+
+.background,
+.foreground,
+.intro
+{
+    position: absolute;
+    height:100%;
+    width:100%;
+    object-fit: cover;
+}
+
+
+
+.container
+{
+
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 50px 0;
+    gap: 40px 60px;
+    background: url(bg25.png);
+}
+
+.container .drop
+{
+    position: relative;
+    width: 350px;
+    height: 350px;
+    box-shadow: inset 20px 20px 20px rgba(0,0,0,0.05),
+    25px 35px 20px rgba(0,0,0,0.05),
+    25px 30px 30px rgba(0,0,0,0.05),
+    inset -20px -20px 25px rgba(255,255,255,0.9);
+    transition: 0.5s ease-in-out;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container .drop:nth-child(1)
+{
+    border-radius:63% 37% 46% 54% / 62% 49% 51% 38% ;
+}
+
+.container .drop:nth-child(2)
+{
+    border-radius:45% 55% 35% 65% / 54% 62% 38% 46% ;
+}
+
+.container .drop:nth-child(3)
+{
+    border-radius:26% 74% 35% 65% / 36% 45% 55% 64% ;
+}
+
+.container .drop:nth-child(4)
+{
+    border-radius:54% 46% 59% 41% / 35% 32% 68% 65% ;
+}
+
+.container .drop:nth-child(5)
+{
+    border-radius:44% 56% 31% 69% / 26% 30% 70% 74% ;
+}
+
+.container .drop:nth-child(6)
+{
+    border-radius:84% 16% 71% 29% / 29% 35% 65% 71%;
+}
+
+.container .drop:hover
+{
+    border-radius: 50%;
+}
+
+.container .drop::before
+{
+    content: '';
+    position: absolute;
+    top: 50px;
+    left: 85px;
+    width: 35px;
+    height: 35px;
+    background: #fff;
+    border-radius: 50%;
+    opacity: 0.9;
+}
+
+.container .drop::after
+{
+    content: '';
+    position: absolute;
+    top: 90px;
+    left: 110px;
+    width: 15px;
+    height: 15px;
+    background: #fff;
+    border-radius: 50%;
+    opacity: 0.9;
+}
+
+
+section{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-size:15px;
+    padding:1rem;
+    background-color:white;
+}
+
+.container .drop .content
+{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    gap: 5px;
+}
+
+.container .drop .content a
+{
+    position: relative;
+    padding: 10px 25px;
+    background: var(--clr);
+    text-decoration: none;
+    color:#fff;
+    border-radius: 25px;
+    font-weight: 500;
+    text-shadow: 0 2px rgba(0,0,0,0.25);
+    opacity: 0.75;
+    transition: 0.5s;
+}
+
+
+.container .drop .content a:hover
+{
+    opacity:1;
+}
+
+.details
+{
+background:url(bg13.jpg);
+}
+
+.header1
+{
+    width:97%;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.2);
+    border-radius:50px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(2px);
+    margin:0;
+    padding:20px;
+}
+
+.personal .container1
+{
+    background-image: url(bg10.jpg);
+    width: 100%;
+    height: 650px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    position: relative;
+    margin:0;
+}
+
+.personal .container1 .image
+{
+    height: 500px;
+    width:80%;
+    max-width:500px;
+    color: #fff;
+    text-align:center;
+    padding: 50px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.2);
+    border-radius:16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(2px);
+    margin:30px;
+}
+
+.container1 .image
+{
+    width: 140px;
+    border-radius: 5%;
+    display:block;
+}
+
+.personalinfo
+{
+    height: 250px;
+    width: 100%;
+    max-width: 400px;
+    color: #fff;
+    font-weight: 500;
+    text-align:center;
+    justify-content: center;
+    padding: 50px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255, 47, 0, 0.2);
+    border-radius:16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(10px);
+    margin:30px;
+}
+
+
+.educ .container2
+{
+    background-image: url(bg22.jpg);
+    width: 100%;
+    height: 100%;
+    background-position: center;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    position: relative;
+    margin:0;
+    
+}
+
+.educ .container2 .image
+{
+    height: 200px;
+    width:80%;
+    max-width:200px;
+    color: #fff;
+    text-align:center;
+    padding: 50px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.2);
+    border-radius:16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(2px);
+    margin:30px;
+}
+
+.container2 .image
+{
+    width: 140px;
+    border-radius: 5%;
+    display:block;
+}
+
+.photodes
+{
+    height: 220px;
+    width:80%;
+    max-width:300px;
+    color: #ffffff;
+    font-weight: 500;
+    text-align:center;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: hsla(313, 100%, 50%, 0.373);
+    border-radius: 5px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(20px);
+    margin:30px;
+}
+
+
+.career .container3
+{
+    background-image: url(bg6.png);
+    width: 100%;
+    height: 650px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    position: relative;
+    margin:0;
+}
+
+.career .container3 .image
+{
+    height: 500px;
+    width:80%;
+    max-width:300px;
+    color: #fff;
+    text-align:center;
+    padding: 50px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.2);
+    border-radius:16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(2px);
+    margin:30px;
+}
+
+.container3 .image
+{
+    width: 140px;
+    border-radius: 5%;
+    display:block;
+}
+
+.careerdesc
+{
+    height: 200px;
+    width:95%;
+    color: #ffffff;
+    font-weight: 500;
+    text-align:center;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: url(bg10.jpg);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(10px);
+    margin:30px;
+}
+
+.career .container4
+{
+    background-image: url(bg6.png);
+    width: 100%;
+    height: 650px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    position: relative;
+    margin:0;
+}
+
+.career .container4 .image
+{
+    height: 500px;
+    width:80%;
+    max-width:300px;
+    color: #fff;
+    text-align:center;
+    padding: 50px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.2);
+    border-radius:16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(2px);
+    margin:30px;
+}
+
+.container4 .image
+{
+    width: 140px;
+    border-radius: 5%;
+    display:block;
+}
+
+.careerdesc1
+{
+    height: 200px;
+    width:95%;
+    color: #ffffff;
+    font-weight: 500;
+    text-align:center;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: url(bg3.jpg);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(50px);
+    margin:30px;
+}
+
+.career .container5
+{
+    background-image: url(bg6.png);
+    width: 100%;
+    height: 650px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    position: relative;
+    margin:0;
+}
+
+.career .container5 .image
+{
+    height: 500px;
+    width:80%;
+    max-width:300px;
+    color: #fff;
+    text-align:center;
+    padding: 50px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.2);
+    border-radius:16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(2px);
+    margin:30px;
+}
+
+.container5 .image
+{
+    width: 140px;
+    border-radius: 5%;
+    display:block;
+}
+
+.careerdesc2{
+    height: 200px;
+    width:95%;
+    color: #ffffff;
+    font-weight: 500;
+    text-align:center;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: url(bg12.jpg);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(50px);
+    margin:30px;
+}
+
+.hobbies .container7
+{
+    background-image: url(bg12.jpg);
+    width: 100%;
+    height: 1000px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    position: relative;
+    margin:0;
+}
+
+.hobbies .container7 .image
+{
+    height: 500px;
+    width:80%;
+    max-width:300px;
+    color: #fff;
+    text-align:center;
+    padding: 50px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.2);
+    border-radius:16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(2px);
+    margin:30px;
+}
+
+.container7 .image
+{
+    width: 140px;
+    border-radius: 5%;
+    display:block;
+}
+
+.photodes1
+{
+    height: 220px;
+    width:80%;
+    max-width:400px;
+    color: #ffffff;
+    font-weight: 500;
+    text-align:center;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: hsla(313, 100%, 50%, 0.373);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(20px);
+    margin:30px;
+}
+
+
+.form
+{
+    background-image: url(bg10.jpg);
+    width: 100%;
+    height: 600px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    position: relative;
+    margin:0;
+}
+
+.form1
+{
+    height: 500px;
+    width:80%;
+    max-width:400px;
+    color: #925bbc;
+    text-align:center;
+    padding: 20px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.2);
+    border-radius:16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(2px);
+    margin:10px;
+}
+
+.email,
+.subject,
+.submit
+{
+    height: 50px;
+    width: 250px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.2);
+    border-radius:16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(2px);
+    margin:10px;
+}
+
+.message
+{
+    height: 250px;
+    width: 250px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.2);
+    border-radius:16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(2px);
+    margin:10px;
+}
+
+.message:hover
+{
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255, 243, 116, 0.2);
+    border-radius:16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(2px);
+    margin:10px;
+}
+
+.email:hover,
+.subject:hover,
+.submit:hover
+{
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255, 243, 116, 0.2);
+    border-radius:16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(2px);
+    margin:10px;
+}
+
+.submit
+{
+    color:#ffeda3;
+    font-weight: 600;
+}
+
+.socmed
+{
+    height: 200px;
+    width: 100%;
+    max-width: 90%;
+    color: #fff;
+    text-align:center;
+    justify-content: center;
+    padding: 50px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: url(bg8.png);
+    border-radius:16px;
+    box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+    backdrop-filter:blur(2px);
+    margin:20px;
+}
+
+.socmed img
+{
+    height: 100%;
+}
